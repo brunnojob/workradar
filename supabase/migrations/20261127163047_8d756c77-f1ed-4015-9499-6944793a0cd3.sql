@@ -1,0 +1,2 @@
+CREATE POLICY "Server only daily disclosures" ON public.divulgacoes_diarias FOR ALL TO service_role USING (true) WITH CHECK (true);
+CREATE POLICY "Server only Maps sync" ON public.maps_sincronizacoes FOR ALL TO service_role USING (true) WITH CHECK (true);
